@@ -24,5 +24,6 @@ fish_add_path $BUN_INSTALL/bin
 fish_add_path $HOME/.spicetify
 fish_add_path $HOME/.opencode/bin
 fish_add_path $HOME/.config/scripts
+fish_add_path $HOME/.elan/bin
 
 zoxide init fish | source
