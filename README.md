@@ -11,6 +11,41 @@ My hyprland configuration with noctalia.
 ![screenshot](./screenshots/screenshot.png)
 ![screenshot](./screenshots/screenshot2.png)
 
+## Prerequisites
+ 
+These dotfiles are built for [CachyOS](https://cachyos.org/) with Hyprland. On other distros, you may need to adjust some paths and commands.
+ 
+### Core
+- [Git](https://git-scm.com/) and [GNU Stow](https://www.gnu.org/software/stow/), to clone and apply the dotfiles
+- [Hyprland](https://hypr.land/) (0.55 or newer)
+- [Noctalia](https://github.com/noctalia-dev/noctalia-shell)
+- [uwsm](https://github.com/Vladimir-csp/uwsm), to stop the session with `SUPER + M`
+ 
+### Applications and utilities
+ 
+- [Ghostty](https://ghostty.org/) (terminal)
+- [Thunar](https://docs.xfce.org/xfce/thunar/start) (file manager)
+- [Tumbler](https://docs.xfce.org/xfce/thunar/4.16/tumbler) (thunar uses it to generate thumbnails)
+- [Zen Browser](https://zen-browser.app/), installed through Flatpak as `app.zen_browser.zen`
+- [hyprpicker](https://github.com/hyprwm/hyprpicker) (color picker)
+- WirePlumber (`wpctl`), `brightnessctl` and `playerctl` (media and brightness keys)
+- `poweralertd` (battery notifications)
+ 
+### Shell
+ 
+- [fish](https://fishshell.com/) with `cachyos-fish-config`
+- [zoxide](https://github.com/ajeetdsouza/zoxide)
+- [Go](https://go.dev/) (`config.fish` runs `go env GOPATH`)
+- [eza](https://github.com/eza-community/eza), which `ls` is aliased to.
+ 
+### Optional
+ 
+- [fastfetch](https://github.com/fastfetch-cli/fastfetch) and a [Nerd Font](https://www.nerdfonts.com/) for its icons
+- [superfile](https://github.com/yorukot/superfile) (terminal file manager)
+- [Neovim](https://neovim.io/) (full config setup guide [here](https://github.com/radeqq007/nvim-config))
+ 
+
+
 ## Installation
 
 Clone the repo:
