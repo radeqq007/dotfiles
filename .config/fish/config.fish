@@ -12,7 +12,7 @@ alias gp="git push"
 alias gpl="git pull"
 alias cls="clear"
 
-alias ls="exa"
+alias ls="eza"
 
 set -gx EDITOR nvim
 
