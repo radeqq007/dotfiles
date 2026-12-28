@@ -107,5 +107,5 @@ Main config is located in `.config/hypr/hyprland.lua` which imports the respecti
 
 ### Neovim
 
-Linked as a submodule. The full NeoVim config and its details are located in [this repo](https://github.com/radeqq007/nvim-config).
+Linked as a submodule. The full Neovim config and its details are located in [this repo](https://github.com/radeqq007/nvim-config).
 
