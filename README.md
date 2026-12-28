@@ -32,8 +32,6 @@ cd dotfiles
 stow .
 ```
 
-``
-
 ## Config includes
 
 ### Hyprland
