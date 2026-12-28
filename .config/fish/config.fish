@@ -12,6 +12,8 @@ alias gp="git push"
 alias gpl="git pull"
 alias cls="clear"
 
+alias ls="exa"
+
 set -gx EDITOR nvim
 
 fish_add_path $HOME/.local/bin
